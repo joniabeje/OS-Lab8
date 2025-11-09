@@ -1,9 +1,5 @@
-# build
 mmu
 *.o
 *.out
 *.exe
 *.dSYM/
-# misc
-*.swp
-.DS_Store
